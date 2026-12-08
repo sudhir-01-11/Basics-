@@ -18,18 +18,6 @@ const userSchema=new mongoose.Schema({
         required:true,
         unique:true
 
-    },
-    accessToken:{
-        type:"string",
-        default:'null',
-        select:false
-
-    },
-    refreshToken:{
-        type:"string",
-        default:'null',
-        select:false
-        
     }
 
 },{timestamps:true});
