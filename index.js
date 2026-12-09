@@ -1,15 +1,17 @@
 
 import express from 'express'
 import config from "./config/config.js"
+import userRouter from "./routes/user.routes.js";
+import cookieParser from 'cookie-parser';
 
 
 const app=express();
 app.use(express.json());
 app.use(cookieParser());
 
-app.get('/api/welcome',(req,res)=>{
-    res.send("hi i am sudhir welcome to my page please register");
-});
+
+app.use("/api/users", userRouter);
+
 
 
 
